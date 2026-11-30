@@ -1,0 +1,3 @@
+# Sites that block automated link checkers (they work in a browser)
+https://www.linkedin.com/.*
+https://claude.ai/.*

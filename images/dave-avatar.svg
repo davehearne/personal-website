@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">Cartoon portrait of Dave Hearne</title>
+  <defs>
+    <clipPath id="c"><circle cx="120" cy="120" r="120"/></clipPath>
+  </defs>
+  <circle cx="120" cy="120" r="120" fill="#ffd84a"/>
+  <g clip-path="url(#c)">
+    <!-- little code brackets in the background -->
+    <g fill="none" stroke="#101418" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".12">
+      <path d="M38 70 24 84l14 14M202 70l14 14-14 14"/>
+    </g>
+    <!-- neck -->
+    <path d="M100 148h40v18c0 5 10 9 24 11l-44 40-44-40c14-2 24-6 24-11z" fill="#e7b48f"/>
+    <!-- black gi -->
+    <path d="M14 240c4-36 22-56 60-64l46 46 46-46c38 8 56 28 60 64z" fill="#15181c"/>
+    <!-- open chest -->
+    <path d="M86 172l34 54 34-54c-10 10-58 10-68 0z" fill="#e7b48f"/>
+    <!-- lapels -->
+    <path d="M74 176l46 64h-16L66 182z" fill="#2b3036"/>
+    <path d="M166 176l-46 64h16l38-58z" fill="#2b3036"/>
+    <!-- medal ribbon + medal -->
+    <path d="M102 186l18 34 18-34" fill="none" stroke="#2f7bd9" stroke-width="6" stroke-linejoin="round"/>
+    <rect x="108" y="214" width="24" height="24" rx="3" fill="#e5c25a" stroke="#9c7c23" stroke-width="2.5"/>
+    <path d="M114 222l6 6 6-6" fill="none" stroke="#9c7c23" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- ears -->
+    <ellipse cx="66" cy="112" rx="10" ry="15" fill="#efbf9b"/>
+    <ellipse cx="174" cy="112" rx="10" ry="15" fill="#efbf9b"/>
+    <path d="M66 104c-4 4-4 12 0 16M174 104c4 4 4 12 0 16" fill="none" stroke="#c98d68" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- head -->
+    <path d="M120 34c32 0 54 22 54 58v22c0 34-24 58-54 58s-54-24-54-58V92c0-36 22-58 54-58z" fill="#f4c9a6"/>
+    <!-- shine on the bald head -->
+    <ellipse cx="100" cy="52" rx="16" ry="8" fill="#fff" opacity=".45" transform="rotate(-20 100 52)"/>
+    <!-- beard -->
+    <path d="M72 126c4 28 22 46 48 46s44-18 48-46c-6 10-12 16-18 18-8-5-18-7-30-7s-22 2-30 7c-6-2-12-8-18-18z" fill="#8b7764"/>
+    <!-- moustache -->
+    <path d="M98 142c6-6 14-8 22-6 8-2 16 0 22 6-6 2-14 2-22 0-8 2-16 2-22 0z" fill="#7a6655"/>
+    <!-- smile -->
+    <path d="M104 150c8 7 24 7 32 0" fill="none" stroke="#5a2f22" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- nose -->
+    <path d="M120 104v22c0 4-4 6-8 5" fill="none" stroke="#c98d68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- eyebrows -->
+    <path d="M86 92c6-5 15-6 22-3M134 89c7-3 16-2 22 3" fill="none" stroke="#7d6a58" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- eyes (smiling) -->
+    <path d="M88 106c4-5 13-5 17 0M135 106c4-5 13-5 17 0" fill="none" stroke="#101418" stroke-width="4" stroke-linecap="round"/>
+    <!-- smile lines -->
+    <path d="M80 106l-5 3M160 106l5 3M84 113l-5 5M156 113l5 5" fill="none" stroke="#c98d68" stroke-width="2" stroke-linecap="round"/>
+    <!-- cheeks -->
+    <ellipse cx="90" cy="122" rx="8" ry="5" fill="#ee9c86" opacity=".45"/>
+    <ellipse cx="150" cy="122" rx="8" ry="5" fill="#ee9c86" opacity=".45"/>
+  </g>
+</svg>
