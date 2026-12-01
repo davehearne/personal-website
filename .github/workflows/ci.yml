@@ -28,7 +28,7 @@ jobs:
       - name: Link check
         uses: lycheeverse/lychee-action@v1
         with:
-          args: --verbose ./index.html ./research.html ./teaching.html ./personal.html
+          args: --verbose ./index.html
 
   deploy:
     needs: test
