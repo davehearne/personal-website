@@ -13,7 +13,8 @@
   The home page shows the first 4 updates; older ones go behind a "Show older updates" button.
   Anything inside these comment marks is ignored.
 -->
-
+## 02 DEC 2026 | HTML RECAP LIVE
+The updated HTML recap section is now live! 
 ## 30 Nov 2026 | New home page
 Welcome! This is the new home for all my modules. Each module has its own interactive site with a new section released every week. Check back here for updates.
 
