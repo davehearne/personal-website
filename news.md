@@ -13,6 +13,10 @@
   The home page shows the first 4 updates; older ones go behind a "Show older updates" button.
   Anything inside these comment marks is ignored.
 -->
+## 11 DEC 2026 | HTML RECAP LIVE
+Exams created to replace paper based sections. 
+Github actions will run each exam script against the grading rubric and return the result in a new mard down file in the students' repo. 
+Testing in progress.
 ## 02 DEC 2026 | HTML RECAP LIVE
 The updated HTML recap section is now live! 
 ## 30 Nov 2026 | New home page
