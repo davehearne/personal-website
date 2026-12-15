@@ -13,6 +13,10 @@
   The home page shows the first 4 updates; older ones go behind a "Show older updates" button.
   Anything inside these comment marks is ignored.
 -->
+## 19 DEC 2026 | HTML RECAP LIVE
+Integrating Github with Plesk for a better student experience. 
+This replaces the need for constant file uploads and replaces M: Drive dependency. 
+Student now push to git, changes are shown on web server and checked on repository.
 ## 11 DEC 2026 | HTML RECAP LIVE
 Exams created to replace paper based sections. 
 Github actions will run each exam script against the grading rubric and return the result in a new mard down file in the students' repo. 
