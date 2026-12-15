@@ -13,7 +13,7 @@
   The home page shows the first 4 updates; older ones go behind a "Show older updates" button.
   Anything inside these comment marks is ignored.
 -->
-## 19 DEC 2026 | HTML RECAP LIVE
+## 19 DEC 2026 | GIT INTEGRATION
 Integrating Github with Plesk for a better student experience. 
 This replaces the need for constant file uploads and replaces M: Drive dependency. 
 Student now push to git, changes are shown on web server and checked on repository.
