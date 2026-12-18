@@ -13,6 +13,8 @@
   The home page shows the first 4 updates; older ones go behind a "Show older updates" button.
   Anything inside these comment marks is ignored.
 -->
+## 18 DEC 2026 | GITHUB INTEGRATION & DASHBOARD
+GitHub integration and dashboard work has begun! Excited to see where this leads to.
 ## 19 DEC 2026 | GIT INTEGRATION
 Integrating Github with Plesk for a better student experience. 
 This replaces the need for constant file uploads and replaces M: Drive dependency. 
