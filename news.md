@@ -15,7 +15,7 @@
 -->
 ## 18 DEC 2026 | GITHUB INTEGRATION & DASHBOARD
 GitHub integration and dashboard work has begun! Excited to see where this leads to.
-## 19 DEC 2026 | GIT INTEGRATION
+## 15 DEC 2026 | GIT INTEGRATION
 Integrating Github with Plesk for a better student experience. 
 This replaces the need for constant file uploads and replaces M: Drive dependency. 
 Student now push to git, changes are shown on web server and checked on repository.
